@@ -16,3 +16,6 @@ secrets.json
 
 # Data
 data/
+
+# Docker
+qdrant_storage/

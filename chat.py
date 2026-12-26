@@ -22,7 +22,7 @@ vector_db = QdrantVectorStore.from_existing_collection(
 )
 
 #Take user input
-user_input = input("Hi ,what do u wanna ask?:")
+user_input = input("\nHi ,what do u wanna ask?:")
 
 # Relevant chunks from the vector db
 search_results = vector_db.similarity_search(query=user_input)
